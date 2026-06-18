@@ -1,0 +1,24 @@
+{
+  "name": "com.techcosmos.eventbus",
+  "displayName": "Tech-Cosmos Event Bus",
+  "version": "1.1.0",
+  "description": "Type-safe in-process event bus for decoupled framework integration. Publishers and subscribers never reference each other. Optional glue between Input, Targeting, Skill, and Combat via project-defined event structs.",
+  "keywords": [
+    "event",
+    "bus",
+    "messaging",
+    "decoupled",
+    "tech-cosmos"
+  ],
+  "category": "Framework",
+  "author": {
+    "name": "Tech-Cosmos",
+    "email": "3427463164@qq.com",
+    "url": "https://github.com/PeterParkers007/Tech-Cosmos"
+  },
+  "unity": "2022.3",
+  "unityRelease": "0f1",
+  "dependencies": {
+    "com.techcosmos.core": "1.1.0"
+  }
+}
