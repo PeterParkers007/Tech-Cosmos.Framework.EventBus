@@ -1,3 +1,5 @@
+using UnityEngine;
+
 namespace TechCosmos.EventBus.Runtime
 {
     /// <summary>
@@ -14,5 +16,12 @@ namespace TechCosmos.EventBus.Runtime
         }
 
         public static void Reset() => _instance = new EventBus();
+
+        /// <summary>
+        /// Disable Domain Reload 时静态 Bus 不会随进 Play 清空；
+        /// SubsystemRegistration 仍会执行，在此重置避免订阅指向已销毁对象。
+        /// </summary>
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetOnPlayModeEnter() => Reset();
     }
 }
